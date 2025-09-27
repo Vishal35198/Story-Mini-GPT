@@ -1,0 +1,17 @@
+training:
+  batch_size: 32     # Very small batch size
+  learning_rate: 2e-4  # Lower learning rate
+  max_iters: 500   # Fewer iterations
+  weight_decay: 0.1
+  grad_norm_clip: 1.0
+  lr_decay_iters: 50000
+  checkpoint_dir: /checkpoint_dir
+  warmup_steps: 10
+
+logging:
+  log_dir: "./logs"
+  log_level: "INFO"
+  log_interval: 50   # More frequent logging
+
+data:
+  corpus_path: corpus.txt

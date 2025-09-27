@@ -1,0 +1,8 @@
+model:
+  vocab_size: 10000  # Reduced vocabulary
+  n_embd: 128       # Very small embedding size
+  n_layer: 4        # Only 4 layers
+  n_head: 4         # Only 4 attention heads
+  dropout: 0.1
+  bias: True
+  block_size: 256   # Very short context window

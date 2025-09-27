@@ -1,0 +1,194 @@
+INFO:root:Calling foo at E:\GPT_Custom_Transformer\trace_checkback.py:20
+INFO:root:Executing line 21 in foo
+INFO:root:foo returned None
+INFO:root:Calling _shutdown at C:\Users\visha\anaconda3\envs\deep-learning\Lib\threading.py:1541
+INFO:root:Executing line 1550 in _shutdown
+INFO:root:Executing line 1555 in _shutdown
+INFO:root:Executing line 1559 in _shutdown
+INFO:root:Executing line 1563 in _shutdown
+INFO:root:Calling ident at C:\Users\visha\anaconda3\envs\deep-learning\Lib\threading.py:1168
+INFO:root:Executing line 1177 in ident
+INFO:root:Executing line 1178 in ident
+INFO:root:ident returned 14784
+INFO:root:Executing line 1564 in _shutdown
+INFO:root:Executing line 1567 in _shutdown
+INFO:root:Executing line 1568 in _shutdown
+INFO:root:Executing line 1569 in _shutdown
+INFO:root:Executing line 1570 in _shutdown
+INFO:root:Calling _stop at C:\Users\visha\anaconda3\envs\deep-learning\Lib\threading.py:1051
+INFO:root:Executing line 1068 in _stop
+INFO:root:Executing line 1069 in _stop
+INFO:root:Executing line 1070 in _stop
+INFO:root:Executing line 1071 in _stop
+INFO:root:Executing line 1072 in _stop
+INFO:root:Executing line 1073 in _stop
+INFO:root:Calling daemon at C:\Users\visha\anaconda3\envs\deep-learning\Lib\threading.py:1206
+INFO:root:Executing line 1218 in daemon
+INFO:root:Executing line 1219 in daemon
+INFO:root:daemon returned False
+INFO:root:Executing line 1074 in _stop
+INFO:root:Executing line 1076 in _stop
+INFO:root:Calling _maintain_shutdown_locks at C:\Users\visha\anaconda3\envs\deep-learning\Lib\threading.py:829
+INFO:root:Executing line 839 in _maintain_shutdown_locks
+INFO:root:Calling <listcomp> at C:\Users\visha\anaconda3\envs\deep-learning\Lib\threading.py:839
+INFO:root:Executing line 839 in <listcomp>
+INFO:root:Executing line 839 in <listcomp>
+INFO:root:<listcomp> returned [<unlocked _thread.lock object at 0x00000288C4296B40>]
+INFO:root:Executing line 840 in _maintain_shutdown_locks
+INFO:root:_maintain_shutdown_locks returned None
+INFO:root:Executing line 1074 in _stop
+INFO:root:_stop returned None
+INFO:root:Executing line 1580 in _shutdown
+INFO:root:Executing line 1581 in _shutdown
+INFO:root:Executing line 1582 in _shutdown
+INFO:root:Executing line 1583 in _shutdown
+INFO:root:Executing line 1581 in _shutdown
+INFO:root:Executing line 1585 in _shutdown
+INFO:root:Executing line 1586 in _shutdown
+INFO:root:_shutdown returned None
+INFO:root:Calling shutdown at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:2170
+INFO:root:Executing line 2177 in shutdown
+INFO:root:Executing line 2180 in shutdown
+INFO:root:Executing line 2181 in shutdown
+INFO:root:Executing line 2182 in shutdown
+INFO:root:Executing line 2183 in shutdown
+INFO:root:Executing line 2184 in shutdown
+INFO:root:Calling acquire at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:922
+INFO:root:Executing line 926 in acquire
+INFO:root:Executing line 927 in acquire
+INFO:root:acquire returned None
+INFO:root:Executing line 2185 in shutdown
+INFO:root:Calling flush at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:1087
+INFO:root:Executing line 1091 in flush
+INFO:root:Calling acquire at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:922
+INFO:root:Executing line 926 in acquire
+INFO:root:Executing line 927 in acquire
+INFO:root:acquire returned None
+INFO:root:Executing line 1092 in flush
+INFO:root:Executing line 1093 in flush
+INFO:root:Executing line 1094 in flush
+INFO:root:Executing line 1096 in flush
+INFO:root:Calling release at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:929
+INFO:root:Executing line 933 in release
+INFO:root:Executing line 934 in release
+INFO:root:release returned None
+INFO:root:flush returned None
+INFO:root:Executing line 2186 in shutdown
+INFO:root:Calling close at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:1183
+INFO:root:Executing line 1187 in close
+INFO:root:Calling acquire at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:922
+INFO:root:Executing line 926 in acquire
+INFO:root:Executing line 927 in acquire
+INFO:root:acquire returned None
+INFO:root:Executing line 1188 in close
+INFO:root:Executing line 1189 in close
+INFO:root:Executing line 1190 in close
+INFO:root:Executing line 1191 in close
+INFO:root:Executing line 1192 in close
+INFO:root:Calling flush at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:1087
+INFO:root:Executing line 1091 in flush
+INFO:root:Calling acquire at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:922
+INFO:root:Executing line 926 in acquire
+INFO:root:Executing line 927 in acquire
+INFO:root:acquire returned None
+INFO:root:Executing line 1092 in flush
+INFO:root:Executing line 1093 in flush
+INFO:root:Executing line 1094 in flush
+INFO:root:Executing line 1096 in flush
+INFO:root:Calling release at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:929
+INFO:root:Executing line 933 in release
+INFO:root:Executing line 934 in release
+INFO:root:release returned None
+INFO:root:flush returned None
+INFO:root:Executing line 1194 in close
+INFO:root:Executing line 1195 in close
+INFO:root:Executing line 1196 in close
+INFO:root:Executing line 1197 in close
+INFO:root:Executing line 1203 in close
+INFO:root:Calling close at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:998
+INFO:root:Executing line 1008 in close
+INFO:root:Calling _acquireLock at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:228
+INFO:root:Executing line 234 in _acquireLock
+INFO:root:Executing line 235 in _acquireLock
+INFO:root:_acquireLock returned None
+INFO:root:Executing line 1009 in close
+INFO:root:Executing line 1010 in close
+INFO:root:Executing line 1011 in close
+INFO:root:Executing line 1014 in close
+INFO:root:Calling _releaseLock at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:237
+INFO:root:Executing line 241 in _releaseLock
+INFO:root:Executing line 242 in _releaseLock
+INFO:root:_releaseLock returned None
+INFO:root:close returned None
+INFO:root:Executing line 1205 in close
+INFO:root:Calling release at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:929
+INFO:root:Executing line 933 in release
+INFO:root:Executing line 934 in release
+INFO:root:release returned None
+INFO:root:close returned None
+INFO:root:Executing line 2194 in shutdown
+INFO:root:Calling release at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:929
+INFO:root:Executing line 933 in release
+INFO:root:Executing line 934 in release
+INFO:root:release returned None
+INFO:root:Executing line 2177 in shutdown
+INFO:root:Executing line 2180 in shutdown
+INFO:root:Executing line 2181 in shutdown
+INFO:root:Executing line 2182 in shutdown
+INFO:root:Executing line 2183 in shutdown
+INFO:root:Executing line 2184 in shutdown
+INFO:root:Calling acquire at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:922
+INFO:root:Executing line 926 in acquire
+INFO:root:Executing line 927 in acquire
+INFO:root:acquire returned None
+INFO:root:Executing line 2185 in shutdown
+INFO:root:Calling flush at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:1087
+INFO:root:Executing line 1091 in flush
+INFO:root:Calling acquire at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:922
+INFO:root:Executing line 926 in acquire
+INFO:root:Executing line 927 in acquire
+INFO:root:acquire returned None
+INFO:root:Executing line 1092 in flush
+INFO:root:Executing line 1093 in flush
+INFO:root:Calling stream at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:1249
+INFO:root:Executing line 1251 in stream
+INFO:root:stream returned <_io.TextIOWrapper name='<stderr>' mode='w' encoding='utf-8'>
+INFO:root:Calling stream at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:1249
+INFO:root:Executing line 1251 in stream
+INFO:root:stream returned <_io.TextIOWrapper name='<stderr>' mode='w' encoding='utf-8'>
+INFO:root:Executing line 1094 in flush
+INFO:root:Calling stream at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:1249
+INFO:root:Executing line 1251 in stream
+INFO:root:stream returned <_io.TextIOWrapper name='<stderr>' mode='w' encoding='utf-8'>
+INFO:root:Executing line 1096 in flush
+INFO:root:Calling release at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:929
+INFO:root:Executing line 933 in release
+INFO:root:Executing line 934 in release
+INFO:root:release returned None
+INFO:root:flush returned None
+INFO:root:Executing line 2186 in shutdown
+INFO:root:Calling close at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:998
+INFO:root:Executing line 1008 in close
+INFO:root:Calling _acquireLock at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:228
+INFO:root:Executing line 234 in _acquireLock
+INFO:root:Executing line 235 in _acquireLock
+INFO:root:_acquireLock returned None
+INFO:root:Executing line 1009 in close
+INFO:root:Executing line 1010 in close
+INFO:root:Executing line 1011 in close
+INFO:root:Executing line 1014 in close
+INFO:root:Calling _releaseLock at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:237
+INFO:root:Executing line 241 in _releaseLock
+INFO:root:Executing line 242 in _releaseLock
+INFO:root:_releaseLock returned None
+INFO:root:close returned None
+INFO:root:Executing line 2194 in shutdown
+INFO:root:Calling release at C:\Users\visha\anaconda3\envs\deep-learning\Lib\logging\__init__.py:929
+INFO:root:Executing line 933 in release
+INFO:root:Executing line 934 in release
+INFO:root:release returned None
+INFO:root:Executing line 2177 in shutdown
+INFO:root:shutdown returned None
+INFO:root:Calling foo at trace_checkback.py:20
+INFO:root:Executing line 21 in foo
+INFO:root:foo returned None

@@ -1,0 +1,8 @@
+model:
+  vocab_size: 50257
+  n_embd: 768
+  n_layer: 12
+  n_head: 12
+  dropout: 0.1
+  bias: True
+  block_size: 1024

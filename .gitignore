@@ -1,0 +1,7 @@
+# Ignore Python cache and logs
+__pycache__/
+*.log
+
+# Ignore model checkpoints
+checkpoints/
+*.pt
